@@ -1,0 +1,505 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="St. Edward High School Lubaga — Empowering minds, shaping futures. O-Level & A-Level excellence in Kampala, Uganda.">
+  <link rel="icon" type="image/png" href="images/favicon.png">
+  <title>St. Edward High School Lubaga | Excellence in Education</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="CSS/style.css">
+</head>
+<body>
+
+  <!-- ================= TOP BAR ================= -->
+  <div class="topbar">
+    <div class="container topbar-flex">
+      <div class="topbar-left">
+      <div>
+        <h4>Contact</h4>
+        <div class="footer-contact-spans">
+          <!-- Address -->
+          <span><i class="fas fa-map-marker-alt"></i> Mugwanya Road, Kampala</span>
+          
+          <!-- Phone (Active) -->
+          <span>
+            <i class="fas fa-phone-alt"></i> 
+            <a href="tel:+256702503613">0702 503 613</a> / 
+            <a href="tel:+256779413970">0779 413 970</a>
+          </span>
+          
+          <!-- Email (Active) -->
+          <span>
+            <i class="fas fa-envelope"></i> 
+            <a href="mailto:info@stewardlubaga.ac.ug">info@stewardlubaga.ac.ug</a>
+          </span>
+        </div>
+        
+      </div>
+      </div>   
+      <div class="topbar-right">
+        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+        <a href="#" aria-label="X"><i class="fab fa-x-twitter"></i></a>
+        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+        <a href="#" aria-label="TikTok"><i class="fab fa-tiktok"></i></a> <!-- ADDED TIKTOK -->
+        <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+        
+         <!-- PORTALS TURNED OFF FOR NOW
+        <a href="student/login.html" class="admin-btn" style="background: #1565c0; border-color: #1565c0;"><i class="fas fa-user-graduate"></i> Student Portal</a>
+       
+        <a href="admin/login.html" class="admin-btn"><i class="fas fa-lock"></i> Staff Portal</a>-->
+
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= HEADER / NAV ================= -->
+  <header class="site-header" id="siteHeader">
+    <div class="container nav-flex">
+      <a href="index.html" class="brand">
+        <img src="images/ST. EDWARD LOGO.webp" alt="St. Edward High School Logo" class="brand-logo">
+        <div class="brand-text">
+        <strong>St. Edward</strong>
+        <small>High School · Lubaga</small>
+  </div>
+</a>
+      </a>
+
+      <nav class="primary-nav" id="primaryNav">
+        <ul>
+          <li><a href="index.html" class="active">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li class="has-dropdown">
+            <a href="academics.html">Academics <i class="fas fa-chevron-down"></i></a>
+            <ul class="dropdown">
+              <li><a href="academics.html#olevel">O-Level</a></li>
+              <li><a href="academics.html#alevel">A-Level</a></li>
+              <li><a href="academics.html#departments">Academic Departments</a></li>
+            </ul>
+          </li>
+          <li class="has-dropdown">
+            <a href="admissions.html">Admissions <i class="fas fa-chevron-down"></i></a>
+            <ul class="dropdown">
+              <li><a href="admissions.html#requirements">Requirements</a></li>
+              <li><a href="admissions.html#fees">Fees Structure</a></li>
+              <li><a href="admissions.html#enquiry">Enquiry</a></li>
+            </ul>
+          </li>
+          <li><a href="school-life.html">School Life</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="news.html">News &amp; Events</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-cta">
+        <a href="admissions.html" class="btn btn-gold">Apply Now</a>
+        <button class="hamburger" id="hamburger" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ================= HERO ================= -->
+  <section class="hero-slider" id="home">
+  
+    <!-- Slide 1 -->
+    <div class="slide active" style="background-image: linear-gradient(rgba(15, 45, 25, 0.151), rgba(15, 45, 25, 0.158)), url('images/sted\ students.webp');">
+      <div class="container hero-inner">
+        <span class="hero-eyebrow"><i class="fas fa-graduation-cap"></i> Since 2013 · Kampala, Uganda</span>
+        <h1>Empowering Minds.<br><span class="accent">Shaping Futures.</span></h1>
+        <p>A premier Catholic secondary school nurturing disciplined, innovative and God-fearing leaders through academic excellence, character formation and holistic development.</p>
+        <div class="hero-actions">
+          <a href="admissions.html" class="btn btn-gold btn-lg">Apply for Admission <i class="fas fa-arrow-right"></i></a>
+          <a href="about.html" class="btn btn-ghost btn-lg">Discover Our School</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Slide 2 -->
+    <div class="slide" style="background-image: linear-gradient(rgba(15, 45, 25, 0.158), rgba(15, 45, 25, 0.13)), url('images/SCHOOL\ INTRO.webp');">
+      <div class="container hero-inner">
+        <span class="hero-eyebrow"><i class="fas fa-book-open"></i> Academic Excellence</span>
+        <h1>Learn from the<br><span class="accent">Best Educators.</span></h1>
+        <p>Our dedicated teachers and modern facilities provide an environment where every student can thrive and achieve their full potential.</p>
+        <div class="hero-actions">
+          <a href="academics.html" class="btn btn-gold btn-lg">Explore Academics <i class="fas fa-arrow-right"></i></a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Slide 3 -->
+    <div class="slide" style="background-image: linear-gradient(rgba(15,45,25,.75), rgba(15, 45, 25, 0.123)), url('images/SCI\ CLASS\ 2.webp');">
+      <div class="container hero-inner">
+        <span class="hero-eyebrow"><i class="fas fa-futbol"></i> Holistic Development</span>
+        <h1>Beyond the<br><span class="accent">Classroom.</span></h1>
+        <p>We believe in developing the whole student. From sports to clubs and societies, discover life at St. Edward.</p>
+        <div class="hero-actions">
+          <a href="school-life.html" class="btn btn-ghost btn-lg">View School Life</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Navigation Arrows -->
+    <button class="slider-btn prev" id="prevSlide"><i class="fas fa-chevron-left"></i></button>
+    <button class="slider-btn next" id="nextSlide"><i class="fas fa-chevron-right"></i></button>
+
+    <!-- Dots -->
+    <div class="slider-dots">
+      <span class="dot active" data-slide="0"></span>
+      <span class="dot" data-slide="1"></span>
+      <span class="dot" data-slide="2"></span>
+
+  </section>
+
+  <!-- ================= STATS ================= -->
+  <section class="stats-strip">
+    <div class="container stats-grid">
+      <div class="stat"><h3 data-count="500">0</h3><p>Students Enrolled</p></div>
+      <div class="stat"><h3 data-count="32">0</h3><p>Qualified Teachers</p></div>
+      <div class="stat"><h3 data-count="98">0</h3><p>% UNEB Pass Rate</p></div>
+      <div class="stat"><h3 data-count="13">0</h3><p>Years of Excellence</p></div>
+    </div>
+  </section>
+
+  <!-- ================= ABOUT PREVIEW ================= -->
+  <section class="section" id="about">
+    <div class="container two-col">
+      <div class="col-media">
+        <img src="images/sted students.webp" alt="Students on campus">
+        <div class="media-badge"><i class="fas fa-award"></i> UNEB Centre of Excellence</div>
+      </div>
+      <div class="col-text">
+        <span class="section-label">About St. Edward</span>
+        <h2>A Legacy of Excellence in the Heart of Kampala</h2>
+        <p>Founded in 2013, St. Edward High School Lubaga has grown into one of Uganda's most respected secondary institutions. We combine a rigorous O-Level and A-Level curriculum with strong Catholic values, mentorship and co-curricular opportunity.</p>
+        <ul class="check-list">
+          <li><i class="fas fa-check-circle"></i> Consistently top-tier UNEB results</li>
+          <li><i class="fas fa-check-circle"></i> Modern science &amp; ICT laboratories</li>
+          <li><i class="fas fa-check-circle"></i> Safe, disciplined boarding community</li>
+          <li><i class="fas fa-check-circle"></i> Vibrant sports, arts &amp; leadership clubs</li>
+        </ul>
+        <a href="about.html" class="btn btn-primary">Read Our Full Story</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= ACADEMICS PREVIEW ================= -->
+  <section class="section section-alt" id="academics">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-label">Academics</span>
+        <h2>Pathways to Academic Excellence</h2>
+        <p>Structured programmes that prepare every learner for university, career and life.</p>
+      </div>
+      <div class="card-grid-3">
+        <article class="feature-card">
+          <div class="feature-icon"><i class="fas fa-book-open"></i></div>
+          <h3>O-Level Programme</h3>
+          <p>Comprehensive Lower Secondary curriculum (S1–S4) building strong foundations across sciences, humanities and languages.</p>
+          <a href="academics.html#olevel" class="link-arrow">Explore <i class="fas fa-arrow-right"></i></a>
+        </article>
+        <article class="feature-card">
+          <div class="feature-icon"><i class="fas fa-flask"></i></div>
+          <h3>A-Level Programme</h3>
+          <p>Focused Upper Secondary pathways (S5–S6) in Sciences, Arts and Business — designed for university entry and career readiness.</p>
+          <a href="academics.html#alevel" class="link-arrow">Explore <i class="fas fa-arrow-right"></i></a>
+        </article>
+        <article class="feature-card">
+          <div class="feature-icon"><i class="fas fa-chalkboard-teacher"></i></div>
+          <h3>Academic Departments</h3>
+          <p>Dedicated departments for Sciences, Mathematics, Languages, Humanities, ICT and Business, led by experienced educators.</p>
+          <a href="academics.html#departments" class="link-arrow">Explore <i class="fas fa-arrow-right"></i></a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= ADMISSIONS CTA ================= -->
+  <section class="cta-band" id="admissions">
+    <div class="container cta-flex">
+      <div>
+        <span class="section-label light">Admissions Open · 2025/2026</span>
+        <h2>Join the St. Edward Family</h2>
+        <p>Applications are now open for S1 and S5 entry. Secure your place at one of Uganda's leading secondary schools.</p>
+      </div>
+      <div class="cta-actions">
+        <a href="admissions.html" class="btn btn-gold btn-lg">Start Application</a>
+        <a href="admissions.html#fees" class="btn btn-ghost btn-lg">Download Fees Structure</a>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ================= NEWS PREVIEW ================= -->
+  <section class="section" id="news">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-label">News &amp; Events</span>
+        <h2>What's Happening at St. Edward</h2>
+      </div>
+      <div class="news-grid">
+        <article class="news-card">
+          <div class="news-date"><span>15</span>JUN</div>
+          <div class="news-body">
+            <span class="news-tag">Event</span>
+            <h3>Open Day 2027</h3>
+            <p>Prospective parents and students are invited to tour our campus, meet staff and experience St. Edward life.</p>
+            <a href="news.html" class="link-arrow">Read More <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </article>
+        <article class="news-card">
+          <div class="news-date"><span>02</span>JUL</div>
+          <div class="news-body">
+            <span class="news-tag">Academics</span>
+            <h3>End of Term III Examinations</h3>
+            <p>End-of-term examinations begin for all O-Level and A-Level classes. Revision timetables available.</p>
+            <a href="news.html" class="link-arrow">Read More <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </article>
+        <article class="news-card">
+          <div class="news-date"><span>20</span>MAY</div>
+          <div class="news-body">
+            <span class="news-tag">Achievement</span>
+            <h3>UNEB 2025 Results Released</h3>
+            <p>St. Edward records a 98% pass rate at UCE and UACE — congratulations to our students and staff.</p>
+            <a href="news.html" class="link-arrow">Read More <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </article>
+      </div>
+      <div style="text-align:center; margin-top:2.5rem;">
+        <a href="news.html" class="btn btn-primary">All News &amp; Events</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= TESTIMONIALS ================= -->
+  <section class="section section-dark">
+    <div class="container">
+      <div class="section-head light">
+        <span class="section-label light">Testimonials</span>
+        <h2>What Our Community Says</h2>
+      </div>
+      <div class="testimonial-grid">
+        <blockquote class="testimonial">
+          <i class="fas fa-quote-left"></i>
+          <p>St. Edward gave my daughter discipline, confidence and academic excellence. He is now pursuing Doctor course at University.</p>
+          <footer><strong>Mrs. Nakiganda Agnes</strong><span> S6 Class of 2023</span></footer>
+        </blockquote>
+        <blockquote class="testimonial">
+          <i class="fas fa-quote-left"></i>
+          <p>The teachers here genuinely care. The A-Level sciences programme prepared me exceptionally well for university.</p>
+          <footer><strong>Brian Okello</strong><span>Alumnus, UACE 2022</span></footer>
+        </blockquote>
+        <blockquote class="testimonial">
+          <i class="fas fa-quote-left"></i>
+          <p>Our son grew spiritually, socially and academically. St. Edward is truly a home away from home.</p>
+          <footer><strong>Mr. &amp; Mrs. Ssekanjingo Jonathan</strong><span>Parents, S4 Class</span></footer>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= CONTACT PREVIEW ================= -->
+  <section class="section" id="contact">
+    <div class="container contact-flex">
+      <div class="contact-info">
+        <span class="section-label">Contact Us</span>
+        <h2>We'd Love to Hear From You</h2>
+        <p>Reach out for admissions enquiries, school visits or any general information.</p>
+        <ul class="contact-list">
+          <li><i class="fas fa-map-marker-alt"></i><div><strong>Address</strong><span>Mugwanya Road, Lubaga, Kampala</span></div></li>
+          <li><i class="fas fa-phone-alt"></i><div><strong>Phone</strong><span>0702 503 613 / 0779 413 970</span></div></li>
+          <li><i class="fas fa-envelope"></i><div><strong>Email</strong><span>info@stewardlubaga.ac.ug</span></div></li>
+          <li><i class="fas fa-clock"></i><div><strong>Office Hours</strong><span>Mon – Fri, 8:00am – 5:00pm</span></div></li>
+        </ul>
+        <a href="contact.html" class="btn btn-primary" style="margin-top:1.5rem;">Full Contact Page</a>
+      </div>
+      <form class="contact-form" onsubmit="event.preventDefault(); this.reset(); alert('Thank you! Your message has been received.');">
+        <h3>Send a Message</h3>
+        <div class="form-row">
+          <input type="text" placeholder="Full Name" required>
+          <input type="email" placeholder="Email Address" required>
+        </div>
+        <input type="text" placeholder="Subject" required>
+        <textarea rows="5" placeholder="Your message..." required></textarea>
+        <button type="submit" class="btn btn-gold btn-lg">Send Message <i class="fas fa-paper-plane"></i></button>
+      </form>
+    </div>
+  </section>
+
+  <!-- ================= FOOTER ================= -->
+   
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <div class="brand footer-brand">
+          <img src="images/ST. EDWARD LOGO.webp" alt="St. Edward High School Logo" class="brand-logo">
+          <div class="brand-text"><strong>St. Edward</strong><small>High School · Lubaga</small></div>
+        </div>
+        <p class="footer-about">A premier Catholic secondary school in Kampala, Uganda — forming disciplined, innovative and God-fearing leaders since 2013.</p>
+        <div class="social-links">
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+          <a href="#"><i class="fab fa-x-twitter"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-youtube"></i></a>
+        </div>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <ul class="footer-links">
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="academics.html">Academics</a></li>
+          <li><a href="admissions.html">Admissions</a></li>
+          <li><a href="news.html">News &amp; Events</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Academics</h4>
+        <ul class="footer-links">
+          <li><a href="academics.html#olevel">O-Level</a></li>
+          <li><a href="academics.html#alevel">A-Level</a></li>
+          <li><a href="academics.html#departments">Departments</a></li>
+          <li><a href="admissions.html#fees">Fees Structure</a></li>
+          <li><a href="news.html">Calendar</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul class="footer-links footer-contact">
+          <li><i class="fas fa-map-marker-alt"></i> Mugwanya Road, Kampala</li>
+          <li><i class="fas fa-phone-alt"></i> 0702 503 613 / 0779 413 970</li>
+          <li><i class="fas fa-envelope"></i> info@stewardlubaga.ac.ug</li>
+        </ul>
+        <a href="admin/login.html" class="footer-portal"><i class="fas fa-lock"></i> Admin Portal</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container footer-bottom-flex">
+        <p>© 2026 St. Edward High School Lubaga. All rights reserved.</p>
+        <p>Privacy Policy · Terms of Use · Sitemap</p>
+      </div>
+    </div>
+  </footer>
+
+  <a href="#" class="back-to-top" id="backToTop" aria-label="Back to top"><i class="fas fa-arrow-up"></i></a>
+
+  <script>
+    /* Mobile nav toggle */
+    const hamburger = document.getElementById('hamburger');
+    const primaryNav = document.getElementById('primaryNav');
+    hamburger.addEventListener('click', () => {
+      hamburger.classList.toggle('open');
+      primaryNav.classList.toggle('open');
+    });
+
+    /* Sticky header shadow on scroll */
+    const header = document.getElementById('siteHeader');
+    const backToTop = document.getElementById('backToTop');
+    window.addEventListener('scroll', () => {
+      header.classList.toggle('scrolled', window.scrollY > 20);
+      backToTop.classList.toggle('visible', window.scrollY > 400);
+    });
+
+    /* Animated counters */
+    const counters = document.querySelectorAll('[data-count]');
+    const animateCounter = (el) => {
+      const target = +el.dataset.count;
+      let current = 0;
+      const step = Math.ceil(target / 60);
+      const update = () => {
+        current += step;
+        if (current >= target) { el.textContent = target + (target === 98 ? '' : '+'); return; }
+        el.textContent = current;
+        requestAnimationFrame(update);
+      };
+      update();
+    };
+    const statsObserver = new IntersectionObserver((entries) => {
+      entries.forEach(e => {
+        if (e.isIntersecting) {
+          animateCounter(e.target);
+          statsObserver.unobserve(e.target);
+        }
+      });
+    }, { threshold: 0.5 });
+    counters.forEach(c => statsObserver.observe(c));
+
+    /* Reveal-on-scroll animation */
+    const revealEls = document.querySelectorAll('.card, .feature-card, .life-card, .news-card, .testimonial, .two-col, .section-head');
+    revealEls.forEach(el => el.classList.add('reveal'));
+    const revealObserver = new IntersectionObserver((entries) => {
+      entries.forEach(e => {
+        if (e.isIntersecting) { e.target.classList.add('visible'); revealObserver.unobserve(e.target); }
+      });
+    }, { threshold: 0.12 });
+    revealEls.forEach(el => revealObserver.observe(el));
+  </script>
+   <script>
+        /* --- HERO SLIDER LOGIC --- */
+    const slides = document.querySelectorAll('.slide');
+    const dots = document.querySelectorAll('.dot');
+    const prevBtn = document.getElementById('prevSlide');
+    const nextBtn = document.getElementById('nextSlide');
+    let currentSlide = 0;
+    let slideInterval;
+
+    function showSlide(index) {
+      // Remove active class from all
+      slides.forEach(slide => slide.classList.remove('active'));
+      dots.forEach(dot => dot.classList.remove('active'));
+
+      // Add active class to current
+      slides[index].classList.add('active');
+      dots[index].classList.add('active');
+    }
+
+    function nextSlide() {
+      currentSlide = (currentSlide + 1) % slides.length;
+      showSlide(currentSlide);
+    }
+
+    function prevSlide() {
+      currentSlide = (currentSlide - 1 + slides.length) % slides.length;
+      showSlide(currentSlide);
+    }
+
+    // Button clicks
+    nextBtn.addEventListener('click', () => {
+      nextSlide();
+      resetTimer();
+    });
+    
+    prevBtn.addEventListener('click', () => {
+      prevSlide();
+      resetTimer();
+    });
+
+    // Dot clicks
+    dots.forEach((dot, index) => {
+      dot.addEventListener('click', () => {
+        currentSlide = index;
+        showSlide(currentSlide);
+        resetTimer();
+      });
+    });
+
+    // Auto-play
+    function startTimer() {
+      slideInterval = setInterval(nextSlide, 5000); // Changes image every 5 seconds
+    }
+    
+    function resetTimer() {
+      clearInterval(slideInterval);
+      startTimer();
+    }
+
+    startTimer();
+    </script>
+</body>
+</html>

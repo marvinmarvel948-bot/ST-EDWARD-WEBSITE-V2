@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="School Life at St. Edward High School Lubaga — Sports, clubs, societies and co-curricular activities that shape well-rounded students.">
+  <title>School Life | St. Edward High School Lubaga</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="icon" type="image/png" href="images/favicon.png">
+  <link rel="stylesheet" href="CSS/style.css">
+</head>
+<body>
+
+  <!-- ================= TOP BAR ================= -->
+  <div class="topbar">
+    <div class="container topbar-flex">
+      <div class="topbar-left">
+        <span><i class="fas fa-map-pin"></i> Mugwanya Road, Kampala</span>
+        <span><i class="fas fa-phone-alt"></i> 0702 503 613 / 0779 413 970</span>
+        <span><i class="fas fa-envelope"></i> info@stewardlubaga.ac.ug</span>
+      </div>
+      <div class="topbar-right">
+        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+        <a href="#" aria-label="X"><i class="fab fa-x-twitter"></i></a>
+        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+        <a href="#" aria-label="TikTok"><i class="fab fa-tiktok"></i></a> <!-- ADDED TIKTOK -->
+        <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+         <!-- PORTALS TURNED OFF FOR NOW
+        
+        <a href="student/login.html" class="admin-btn" style="background: #1565c0; border-color: #1565c0;"><i class="fas fa-user-graduate"></i> Student Portal</a>
+    
+        <a href="admin/login.html" class="admin-btn"><i class="fas fa-lock"></i> Staff Portal</a>
+      --->
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= HEADER / NAV ================= -->
+  <header class="site-header" id="siteHeader">
+    <div class="container nav-flex">
+      <a href="index.html" class="brand">
+        <img src="images/ST. EDWARD LOGO.webp" alt="St. Edward High School Logo" class="brand-logo">
+        <div class="brand-text">
+          <strong>St. Edward</strong>
+          <small>High School · Lubaga</small>
+        </div>
+      </a>
+
+      <nav class="primary-nav" id="primaryNav">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li class="has-dropdown">
+            <a href="academics.html">Academics <i class="fas fa-chevron-down"></i></a>
+            <ul class="dropdown">
+              <li><a href="academics.html#olevel">O-Level</a></li>
+              <li><a href="academics.html#alevel">A-Level</a></li>
+              <li><a href="academics.html#departments">Academic Departments</a></li>
+            </ul>
+          </li>
+          <li class="has-dropdown">
+            <a href="admissions.html">Admissions <i class="fas fa-chevron-down"></i></a>
+            <ul class="dropdown">
+              <li><a href="admissions.html#requirements">Requirements</a></li>
+              <li><a href="admissions.html#fees">Fees Structure</a></li>
+              <li><a href="admissions.html#enquiry">Enquiry</a></li>
+            </ul>
+          </li>
+          <li><a href="school-life.html" class="active">School Life</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="news.html">News &amp; Events</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-cta">
+        <a href="admissions.html" class="btn btn-gold">Apply Now</a>
+        <button class="hamburger" id="hamburger" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ================= PAGE BANNER ================= -->
+  <section class="page-banner" style="background-image: linear-gradient(rgba(15, 45, 25, 0.644), rgba(15, 45, 25, 0.466)), url('images/SCHOOL INTRO.webp');">
+    <div class="container page-banner-inner">
+      <span class="hero-eyebrow"><i class="fas fa-futbol"></i> School Life</span>
+      <h1>Life Beyond the Classroom</h1>
+      <p>At St. Edward, growth happens both in and out of class — through sports, clubs, faith and community.</p>
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="index.html">Home</a> <i class="fas fa-chevron-right"></i> <span>School Life</span>
+      </nav>
+    </div>
+  </section>
+
+  <!-- ================= OVERVIEW ================= -->
+  <section class="section">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-label">Overview</span>
+        <h2>A Vibrant, Well-Rounded Community</h2>
+        <p>We believe that education extends far beyond the classroom. Our co-curricular programme builds character, leadership, teamwork and creativity in every student.</p>
+      </div>
+      <div class="stats-strip" style="background: var(--green-800); border-radius: var(--radius-lg);">
+        <div class="container stats-grid" style="padding: 1rem 0;">
+          <div class="stat"><h3>6+</h3><p>Sports &amp; Games</p></div>
+          <div class="stat"><h3>7+</h3><p>Clubs &amp; Societies</p></div>
+          <div class="stat"><h3>40+</h3><p>Annual Activities</p></div>
+          <div class="stat"><h3>100%</h3><p>Student Participation</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= SPORTS ================= -->
+  <section class="section section-alt" id="sports">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-label">Sports</span>
+        <h2>Sports &amp; Physical Education</h2>
+        <p>Our sports programme promotes fitness, discipline and teamwork — with pathways to national competition.</p>
+      </div>
+      <div class="dept-grid">
+        <article class="dept-card">
+          <div class="dept-icon"><i class="fas fa-futbol"></i></div>
+          <h3>Football</h3>
+          <p>Boys' and girls' teams compete in inter-house.</p>
+        </article>
+        <article class="dept-card">
+          <div class="dept-icon"><i class="fas fa-running"></i></div>
+          <h3>Athletics</h3>
+          <p>Track and field events, and marathon participation.</p>
+        </article>
+        <article class="dept-card">
+          <div class="dept-icon"><i class="fas fa-volleyball-ball"></i></div>
+          <h3>Volleyball</h3>
+          <p>Strong competitive tradition with regular league participation.</p>
+        </article>
+        <article class="dept-card">
+          <div class="dept-icon"><i class="fas fa-chess"></i></div>
+          <h3>Chess</h3>
+          <p>Strategic thinking through competitive chess leagues and tournaments.</p>
+        </article>
+        <article class="dept-card">
+          <div class="dept-icon"><i class="fas fa-dumbbell"></i></div>
+          <h3> Netball</h3>
+          <p>Traditional team sports fostering strength, agility and teamwork.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= CLUBS & SOCIETIES ================= -->
+  <section class="section" id="clubs">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-label">Clubs &amp; Societies</span>
+        <h2>Clubs &amp; Societies</h2>
+        <p>A rich variety of clubs where students discover passions, build skills and serve the community.</p>
+      </div>
+      <div class="dept-grid">
+        <article class="dept-card">
+          <div class="dept-icon"><i class="fas fa-comments"></i></div>
+          <h3>Debate Club</h3>
+          <p>Sharpening public speaking, critical thinking and argumentation skills.</p>
+        </article>
+        <article class="dept-card">
+          <div class="dept-icon"><i class="fas fa-atom"></i></div>
+          <h3>Science Club</h3>
+          <p>Experiments, science fairs and STEM exploration beyond the classroom.</p>
+        </article>
+        <article class="dept-card">
+          <div class="dept-icon"><i class="fas fa-mask"></i></div>
+          <h3>Drama</h3>
+          <p>Stage performance, acting, scriptwriting and annual drama festivals.</p>
+        </article>
+        <article class="dept-card">
+          <div class="dept-icon"><i class="fas fa-music"></i></div>
+          <h3>Music &amp; Choir</h3>
+          <p>School choir, instrumental music and liturgical singing.</p>
+        </article>
+        <article class="dept-card">
+          <div class="dept-icon"><i class="fas fa-newspaper"></i></div>
+          <h3>Journalism Club</h3>
+          <p>School magazine, newsletters and media production.</p>
+        </article>
+        <article class="dept-card">
+          <div class="dept-icon"><i class="fas fa-pray"></i></div>
+          <h3>Legion of Mary</h3>
+          <p>Faith formation, prayer and Catholic community service.</p>
+        </article>
+        <article class="dept-card">
+          <div class="dept-icon"><i class="fas fa-globe-africa"></i></div>
+          <h3>Environmental Club</h3>
+          <p>Tree planting, sustainability and environmental awareness.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= SCHOOL ACTIVITIES ================= -->
+  <section class="section section-alt" id="activities">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-label">Activities</span>
+        <h2>School Activities &amp; Events</h2>
+        <p>Throughout the year, students participate in activities that celebrate culture, faith and community.</p>
+      </div>
+      <div class="card-grid-3">
+        <article class="feature-card">
+          <div class="feature-icon"><i class="fas fa-church"></i></div>
+          <h3>Annual Retreats</h3>
+          <p>Spiritual retreats for each class level, deepening faith and fostering reflection.</p>
+        </article>
+        <article class="feature-card">
+          <div class="feature-icon"><i class="fas fa-globe"></i></div>
+          <h3>Cultural Day</h3>
+          <p>A colourful celebration of Uganda's diverse cultures, traditions and languages.</p>
+        </article>
+        <article class="feature-card">
+          <div class="feature-icon"><i class="fas fa-hands-helping"></i></div>
+          <h3>Community Outreach</h3>
+          <p>Visits to hospitals, orphanages and community service projects.</p>
+        </article>
+        <article class="feature-card">
+          <div class="feature-icon"><i class="fas fa-map-marked-alt"></i></div>
+          <h3>Educational Trips</h3>
+          <p>Field trips to national parks, industries, museums and universities.</p>
+        </article>
+        <article class="feature-card">
+          <div class="feature-icon"><i class="fas fa-flag"></i></div>
+          <h3>Independence Day</h3>
+          <p>Patriotic celebrations with performances, speeches and marches.</p>
+        </article>
+        <article class="feature-card">
+          <div class="feature-icon"><i class="fas fa-crown"></i></div>
+          <h3>Prefects' Investiture</h3>
+          <p>Formal ceremony installing new student leaders each academic year.</p>
+        </article>
+        <article class="feature-card">
+          <div class="feature-icon"><i class="fas fa-graduation-cap"></i></div>
+          <h3>Prize Giving Day</h3>
+          <p>Annual celebration honoring academic excellence and leadership.</p>
+        </article>
+        <article class="feature-card">
+          <div class="feature-icon"><i class="fas fa-masks-theater"></i></div>
+          <h3>Entertainment Night</h3>
+          <p>Music, dance and drama performances by students for parents and staff.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= DAILY LIFE ================= -->
+  <section class="section">
+    <div class="container two-col">
+      <div class="col-media">
+        <img src="images/sted students.webp" alt="Students on campus">
+        <div class="media-badge"><i class="fas fa-clock"></i> Daily Routine</div>
+      </div>
+      <div class="col-text">
+        <span class="section-label">A Day at St. Edward</span>
+        <h2>What a Typical Day Looks Like</h2>
+        <p>Our daily schedule balances academics, co-curricular activities, meals and rest — creating a healthy, structured rhythm for every student.</p>
+        <ul class="check-list">
+          <li><i class="fas fa-check-circle"></i> <strong>5:30 AM</strong> — Wake up &amp; personal devotion</li>
+          <li><i class="fas fa-check-circle"></i> <strong>6:40 AM</strong> — Morning assembly &amp; announcements</li>
+          <li><i class="fas fa-check-circle"></i> <strong>7:00 AM</strong> — Morning lessons begin</li>
+          <li><i class="fas fa-check-circle"></i> <strong>10:30 AM</strong> — Break &amp; refreshments</li>
+          <li><i class="fas fa-check-circle"></i> <strong>1:10 PM</strong> — Lunch</li>
+          <li><i class="fas fa-check-circle"></i> <strong>2:00 PM</strong> — Afternoon lessons</li>
+          <li><i class="fas fa-check-circle"></i> <strong>4:30 PM</strong> — Sports &amp; co-curricular activities</li>
+          <li><i class="fas fa-check-circle"></i> <strong>6:00 PM</strong> — Evening prep &amp; dinner</li>
+          <li><i class="fas fa-check-circle"></i> <strong>10:00 PM</strong> — Lights out</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= CTA ================= -->
+  <section class="cta-band">
+    <div class="container cta-flex">
+      <div>
+        <span class="section-label light">Experience It</span>
+        <h2>Come See School Life for Yourself</h2>
+        <p>Visit our campus, meet our students and experience the vibrant St. Edward community firsthand.</p>
+      </div>
+      <div class="cta-actions">
+        <a href="contact.html" class="btn btn-gold btn-lg">Book a School Visit</a>
+        <a href="gallery.html" class="btn btn-ghost btn-lg">View Gallery</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <div class="brand footer-brand">
+          <img src="images/ST. EDWARD LOGO.webp" alt="St. Edward High School Logo" class="brand-logo">
+          <div class="brand-text"><strong>St. Edward</strong><small>High School · Lubaga</small></div>
+        </div>
+        <p class="footer-about">A premier Catholic secondary school in Kampala, Uganda — forming disciplined, innovative and God-fearing leaders since 1968.</p>
+        <div class="social-links">
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+          <a href="#"><i class="fab fa-x-twitter"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-youtube"></i></a>
+        </div>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <ul class="footer-links">
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="academics.html">Academics</a></li>
+          <li><a href="admissions.html">Admissions</a></li>
+          <li><a href="news.html">News &amp; Events</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Academics</h4>
+        <ul class="footer-links">
+          <li><a href="academics.html#olevel">O-Level</a></li>
+          <li><a href="academics.html#alevel">A-Level</a></li>
+          <li><a href="academics.html#departments">Departments</a></li>
+          <li><a href="admissions.html#fees">Fees Structure</a></li>
+          <li><a href="news.html">Calendar</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul class="footer-links footer-contact">
+          <li><i class="fas fa-map-marker-alt"></i> Mugwanya Road, Kampala</li>
+          <li><i class="fas fa-phone-alt"></i> 0702 503 613 / 0779 413 970</li>
+          <li><i class="fas fa-envelope"></i> info@stewardlubaga.ac.ug</li>
+        </ul>
+        <a href="admin/login.html" class="footer-portal"><i class="fas fa-lock"></i> Admin Portal</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container footer-bottom-flex">
+        <p>© 2025 St. Edward High School Lubaga. All rights reserved.</p>
+        <p>Privacy Policy · Terms of Use · Sitemap</p>
+      </div>
+    </div>
+  </footer>
+
+  <a href="#" class="back-to-top" id="backToTop" aria-label="Back to top"><i class="fas fa-arrow-up"></i></a>
+
+  <script>
+    const hamburger = document.getElementById('hamburger');
+    const primaryNav = document.getElementById('primaryNav');
+    hamburger.addEventListener('click', () => {
+      hamburger.classList.toggle('open');
+      primaryNav.classList.toggle('open');
+    });
+
+    const header = document.getElementById('siteHeader');
+    const backToTop = document.getElementById('backToTop');
+    window.addEventListener('scroll', () => {
+      header.classList.toggle('scrolled', window.scrollY > 20);
+      backToTop.classList.toggle('visible', window.scrollY > 400);
+    });
+
+    const revealEls = document.querySelectorAll('.dept-card, .feature-card, .two-col, .section-head');
+    revealEls.forEach(el => el.classList.add('reveal'));
+    const revealObserver = new IntersectionObserver((entries) => {
+      entries.forEach(e => {
+        if (e.isIntersecting) { e.target.classList.add('visible'); revealObserver.unobserve(e.target); }
+      });
+    }, { threshold: 0.12 });
+    revealEls.forEach(el => revealObserver.observe(el));
+  </script>
+</body>
+</html>
